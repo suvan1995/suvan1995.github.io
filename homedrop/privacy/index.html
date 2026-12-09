@@ -9,7 +9,7 @@ h2{font-size:19px;margin:36px 0 8px}p,li{color:var(--fg)}.mut{color:var(--mut)}a
 ul{padding-left:22px}hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 </style></head><body><main>
 <h1>HomeDrop privacy policy</h1>
-<p class="mut">Last updated: December 8, 2026</p>
+<p class="mut">Last updated: December 9, 2026</p>
 
 <p>HomeDrop copies photos, videos and other files between your own phone and your own computer.
 It is built so your files go straight from your phone to your PC. We don't run a cloud that stores
@@ -42,6 +42,11 @@ connection isn't possible, a relay. Both run on Cloudflare.</p>
 one-way hash of the pairing keys so only your paired phones can reach your PC. It doesn't keep the messages.</li>
 <li>Your files are encrypted end to end between your phone and your PC (DTLS). The relay forwards encrypted data
 and can't read it.</li>
+<li>Before using the relay, the phone app checks in with the introduction service once a day. It sends a random
+device ID (not linked to your name or pairing), a Google Play Integrity result that confirms the app is the genuine
+version from Google Play, and your Google Play purchase token for the Anywhere upgrade. The service asks Google to
+confirm both, remembers which device IDs use each purchase (to limit sharing), and counts how much relay data each
+device ID uses per month to apply the 20 GB fair-use limit.</li>
 <li>Like any internet service, Cloudflare processes IP addresses and basic connection information to deliver
 traffic. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</li>
 </ul>
